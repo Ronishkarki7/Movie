@@ -31,7 +31,7 @@ function fetchMovies() {
       allMovies = movies; // Store the full list
       renderMovies(allMovies); // Display the full list
     })
-    .catch(error => console.error('Error fetching movies:', error));
+  .catch(error => console.error('Error fetching movies:', error));
 }
 fetchMovies(); // Initial load
 
@@ -67,7 +67,7 @@ form.addEventListener('submit', function(event) {
       this.reset();
       fetchMovies(); // Refresh the list
     })
-    .catch(error => console.error('Error adding movie:', error));
+  .catch(error => console.error('Error adding movie:', error));
 });
 
 // Function to collect new data
@@ -111,5 +111,5 @@ function deleteMovie(movieId) {
       if (!response.ok) throw new Error('Failed to delete movie');
       fetchMovies(); // Refresh list
     })
-    .catch(error => console.error('Error deleting movie:', error));
+  .catch(error => console.error('Error deleting movie:', error));
 }
